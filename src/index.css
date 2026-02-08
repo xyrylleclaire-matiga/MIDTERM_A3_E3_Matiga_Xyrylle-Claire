@@ -1,0 +1,161 @@
+/* Palette: Muted Pink / Dusty Rose */
+:root {
+  --primary-pink: #d4a5a5;    /* Dusty Rose */
+  --light-pink: #f3e0e0;      /* Soft Petal */
+  --dark-pink: #9e7676;       /* Muted Earthy Pink */
+  --bg-color: #faf7f7;        /* Off-white Cream */
+  --text-main: #4a4a4a;       /* Soft Charcoal */
+  --white: #ffffff;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.app-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+header h1 {
+  color: var(--dark-pink);
+  text-align: center;
+  font-weight: 300;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+}
+
+/* Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--dark-pink);
+  padding: 8px 20px;
+  border-radius: 20px;
+  transition: 0.3s;
+  border: 1px solid var(--primary-pink);
+}
+
+.navbar a.active {
+  background-color: var(--primary-pink);
+  color: white;
+}
+
+.navbar a:hover {
+  background-color: var(--light-pink);
+}
+
+/* Filter Bar */
+.filter-bar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.filter-bar button {
+  background: none;
+  border: 1px solid var(--primary-pink);
+  color: var(--dark-pink);
+  padding: 6px 15px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filter-bar button.active {
+  background-color: var(--dark-pink);
+  color: white;
+  border-color: var(--dark-pink);
+}
+
+/* Quote Card */
+.quote-card {
+  background: var(--white);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(212, 165, 165, 0.2);
+  text-align: center;
+  border-left: 5px solid var(--primary-pink);
+  margin-bottom: 25px;
+}
+
+.quote-text {
+  font-size: 1.4rem;
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: var(--text-main);
+}
+
+.quote-author {
+  font-weight: 600;
+  color: var(--dark-pink);
+  margin-bottom: 10px;
+}
+
+.category-tag {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  background-color: var(--light-pink);
+  color: var(--dark-pink);
+  padding: 3px 10px;
+  border-radius: 5px;
+  letter-spacing: 1px;
+}
+
+/* Buttons */
+.new-quote-btn, button[type="submit"] {
+  display: block;
+  margin: 0 auto;
+  background-color: var(--primary-pink);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 2px 8px rgba(212, 165, 165, 0.4);
+}
+
+.new-quote-btn:hover, button[type="submit"]:hover {
+  background-color: var(--dark-pink);
+  transform: translateY(-2px);
+}
+
+/* Form Styling */
+.add-quote-form {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.form-group textarea, .form-group input, .form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--light-pink);
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 1rem;
+}
+
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary-pink);
+}
